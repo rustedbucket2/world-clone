@@ -1,0 +1,35 @@
+Error loading Config from Repository errorAt:Globals.Settings = settings; 
+Object reference not set to an instance of an object.
+   at SkyblockClient.Utils.LoadSettings()
+
+Error loading Config from Repository errorAt:Globals.Settings = settings; 
+Object reference not set to an instance of an object.
+   at SkyblockClient.Utils.LoadSettings()
+
+Error sending WebRequest errorAt:using (WebResponse webResponse = await Task.Run(() => webRequest.GetResponse())) 
+The remote server returned an error: (403) Forbidden.
+   at System.Net.HttpWebRequest.GetResponse()
+   at System.Threading.Tasks.Task`1.InnerInvoke()
+   at System.Threading.Tasks.Task.Execute()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at SkyblockClient.Globals.<DownloadFileByte>d__68.MoveNext()
+
+Error while Downloading GUI Bundle 
+Error sending WebRequest
+   at SkyblockClient.Globals.<DownloadFileByte>d__68.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at SkyblockClient.Persistence.PersistenceMain.<DownloadIndividualMods>d__3.MoveNext()
+
+failed moving GUI Bundle 
+Could not find file 'C:\Users\hunte\Downloads\SkyClient-1.3.13.exe.temp\smooth-scrolling-everywhere-1.2.jar'.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.File.InternalMove(String sourceFileName, String destFileName, Boolean checkHost)
+   at SkyblockClient.Persistence.PersistenceMain.<InstallUniversal>d__2.MoveNext()
+
+Error loading Config from Repository errorAt:Globals.Settings = settings; 
+Object reference not set to an instance of an object.
+   at SkyblockClient.Utils.LoadSettings()
+
